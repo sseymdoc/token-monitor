@@ -1,0 +1,34 @@
+docs/providers/codex.md
+  h_7501e5226a6251 92-93
+src/electron/renderer/edgeDock/presentation.js
+  h_7501e5226a6251 625-626
+src/electron/renderer/homeOverview.js
+  h_7501e5226a6251 174-176
+src/electron/renderer/notch/panel.js
+  h_7501e5226a6251 670-673,937-940
+src/electron/renderer/providers/codex/windows.js
+  h_7501e5226a6251 9,44-53,59-61
+src/shared/providers/codex/limits.js
+  h_7501e5226a6251 156,160,177-181,228-258,284-289,313-345,622-623,1134,1170,1191
+tests/electron/edgeDock.test.js
+  h_7501e5226a6251 2095-2118
+tests/electron/edgeDockLimitCard.test.js
+  h_7501e5226a6251 3803-3857
+tests/electron/homeOverview.test.js
+  h_7501e5226a6251 1410-1455
+tests/electron/notchPanel.test.js
+  h_7501e5226a6251 1627-1664
+tests/shared/limitCollector.codex.test.js
+  h_7501e5226a6251 2206-2365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "69bf5ee2c65e8185af33ae0c72526ea66b94dba2",
+  "prompts": {},
+  "humans": {
+    "h_7501e5226a6251": {
+      "author": "Ethan Liu <ethanliu@Ethans-Mac-Mini.local>"
+    }
+  }
+}
