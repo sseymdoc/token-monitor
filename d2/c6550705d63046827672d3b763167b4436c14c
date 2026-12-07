@@ -1,0 +1,22 @@
+docs/providers/antigravity.md
+  h_7501e5226a6251 93
+src/shared/providers/antigravity/sessionContext.js
+  h_7501e5226a6251 52,153-155,158,161
+src/shared/sqliteReadOnly.js
+  h_7501e5226a6251 3-6,9-13
+tests/shared/antigravitySessionContext.test.js
+  h_7501e5226a6251 147-152,156,220-230,232,236,271,273,275,281,284-286,315,421,505,659
+tests/shared/sqliteReadOnly.test.js
+  h_7501e5226a6251 4,6-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d2c6550705d63046827672d3b763167b4436c14c",
+  "prompts": {},
+  "humans": {
+    "h_7501e5226a6251": {
+      "author": "Ethan Liu <ethanliu@Ethans-Mac-Mini.local>"
+    }
+  }
+}
