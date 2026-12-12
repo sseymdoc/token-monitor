@@ -1,0 +1,36 @@
+tests/shared/scanHomeRoots.test.js
+  s_1a979c3ff79015::t_642cf99d9bb76e 43
+docs/architecture.md
+  s_1a979c3ff79015::t_7d7a8d871e2e4f 55
+src/shared/watchPolicy.js
+  s_1a979c3ff79015::t_0e422ee62c7638 60-61
+tests/shared/customScanPaths.test.js
+  s_1a979c3ff79015::t_642cf99d9bb76e 217,239,248-262,265-267,270-277,282,285
+  s_1a979c3ff79015::t_25c386fe22b0e8 263-264,278-281,283-284
+tests/shared/clientHealth.test.js
+  s_1a979c3ff79015::t_0e422ee62c7638 659
+src/shared/customScanPaths.js
+  s_1a979c3ff79015::t_7020c2acacff90 152,155,157,160-164,166-178,185-187
+  s_1a979c3ff79015::t_80ac4f1a88f064 179-184
+src/shared/clientSources.js
+  s_1a979c3ff79015::t_7d7a8d871e2e4f 633-634
+  s_1a979c3ff79015::t_0e422ee62c7638 613-616
+tests/shared/tokscaleBlankEnv.test.js
+  s_1a979c3ff79015::t_13e30045649de5 71-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c52cedfb336c72bb7748d09b6206a13db30cbd2",
+  "prompts": {},
+  "sessions": {
+    "s_1a979c3ff79015": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a59-8fce-74f3-8427-3b9883de8ea3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "DoctorLiu <lys50622795@gmail.com>"
+    }
+  }
+}
